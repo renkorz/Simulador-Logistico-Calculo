@@ -1,0 +1,7 @@
+[theme]
+# Tema Claro Suave
+base = "light"
+backgroundColor = "#F7F9FC"
+secondaryBackgroundColor = "#EAEFF5"
+textColor = "#2C3E50"
+primaryColor = "#2980B9"
